@@ -1,0 +1,41 @@
+  
+  .heading {
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  
+  .subheading {
+    font-weight: 500;
+  }
+  
+  .text-light {
+    font-weight: 300;
+  }
+
+  .nav-bar{
+    background-color: var(--neutral-white) !important;
+  }
+
+  .custom-btn{
+    background-color: var(--btn-primary-bg) !important;
+    color: var(--text-light) !important;
+  }
+
+  .dropdown-btn:hover{
+    background-color: var(--secondary-periwinkle) !important;
+  }
+
+  .menu-txt{
+    color: var(--text-primary) !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headers) !important;
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-normal) !important;
+    color: var(--neutral-white);
+  }
+
+  .custom-txt{
+    color: var(--text-primary);
+  }

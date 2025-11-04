@@ -1,0 +1,140 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+:root {
+   /* Primary Brand Colors */
+  --primary-blue: #4A6FA5;
+  --primary-sage: #9CB380;
+  --primary-taupe: #BEA89E;
+  
+  /* Secondary Colors */
+  --secondary-periwinkle: #CBD5E8;
+  --secondary-coral: #E8927C;
+  --secondary-teal: #2A6062;
+  
+  /* Neutral Colors */
+  --neutral-offwhite: #F8F7F5;
+  --neutral-lightgray: #E5E5E5;
+  --neutral-charcoal: #333333;
+  --neutral-midgray: #787878;
+  --neutral-white: #FFFFFF;
+  
+  /* Backgrounds */
+  --bg-primary: var(--neutral-offwhite);
+  --bg-secondary: var(--secondary-periwinkle);
+  --bg-accent: var(--primary-sage);
+  --bg-dark: var(--secondary-teal);
+  
+  /* Cards & Containers */
+  --card-bg: var(--neutral-white);
+  --card-border: var(--neutral-lightgray);
+  --card-shadow: rgba(74, 111, 165, 0.1);
+  --card-hover: var(--secondary-periwinkle);
+  --modal-overlay: rgba(51, 51, 51, 0.7);
+  
+  /* Buttons */
+  --btn-primary-bg: var(--primary-blue);
+  --btn-primary-text: var(--neutral-white);
+  --btn-primary-hover: #3A5A87; /* Darker blue */
+  
+  --btn-secondary-bg: var(--secondary-coral);
+  --btn-secondary-text: var(--neutral-white);
+  --btn-secondary-hover: #D57E6A; /* Darker coral */
+  
+  --btn-outline-border: var(--primary-blue);
+  --btn-outline-text: var(--primary-blue);
+  --btn-outline-hover: rgba(74, 111, 165, 0.1);
+  
+  --btn-disabled-bg: var(--neutral-lightgray);
+  --btn-disabled-text: var(--neutral-midgray);
+  
+  /* Text Colors */
+  --text-primary: var(--neutral-charcoal);
+  --text-secondary: var(--neutral-midgray);
+  --text-light: var(--neutral-white);
+  --text-accent: var(--primary-blue);
+  --text-success: #558B6E; /* Green for success messages */
+  --text-error: #C15C5C; /* Red for error messages */
+  
+  /* Forms */
+  --input-border: var(--neutral-lightgray);
+  --input-bg: var(--neutral-white);
+  --input-text: var(--neutral-charcoal);
+  --input-placeholder: var(--neutral-midgray);
+  --input-focus-border: var(--primary-blue);
+  --input-focus-shadow: rgba(74, 111, 165, 0.2);
+  
+  /* Navigation */
+  --nav-bg: var(--neutral-white);
+  --nav-text: var(--primary-blue);
+  --nav-hover: var(--secondary-teal);
+  --nav-active: var(--secondary-coral);
+  
+  /* Calendar & Booking Elements */
+  --calendar-highlight: var(--primary-sage);
+  --calendar-today: var(--secondary-periwinkle);
+  --calendar-unavailable: var(--neutral-lightgray);
+  --calendar-selected: var(--primary-blue);
+  --appointment-confirmed: rgba(155, 179, 128, 0.3); /* Lighter sage */
+  --appointment-pending: rgba(190, 168, 158, 0.3); /* Lighter taupe */
+  
+  /* Feedback & Notifications */
+  --notification-info-bg: rgba(74, 111, 165, 0.1);
+  --notification-info-border: var(--primary-blue);
+  --notification-success-bg: rgba(155, 179, 128, 0.1);
+  --notification-success-border: var(--primary-sage);
+  --notification-warning-bg: rgba(232, 146, 124, 0.1);
+  --notification-warning-border: var(--secondary-coral);
+  --notification-error-bg: rgba(193, 92, 92, 0.1);
+  --notification-error-border: #C15C5C;
+  
+  /* Specific Feature Areas */
+  --testimonials-bg: var(--secondary-periwinkle);
+  --profile-highlight: var(--primary-sage);
+  --resources-section-bg: var(--primary-taupe);
+
+/* Font Families */
+--font-primary: 'Source Sans Pro', sans-serif;
+--font-headers: 'Lora', serif;
+
+/* Font Weights */
+--weight-light: 300;
+--weight-regular: 400;
+--weight-medium: 500;
+--weight-semibold: 600;
+--weight-bold: 700;
+
+/* Font Sizes */
+--text-xs: 0.75rem;     /* 12px */
+--text-sm: 0.875rem;    /* 14px */
+--text-base: 1rem;      /* 16px */
+--text-lg: 1.125rem;    /* 18px */
+--text-xl: 1.25rem;     /* 20px */
+--text-2xl: 1.5rem;     /* 24px */
+--text-3xl: 1.875rem;   /* 30px */
+--text-4xl: 2.25rem;    /* 36px */
+
+/* Line Heights */
+--leading-tight: 1.2;
+--leading-normal: 1.5;
+--leading-relaxed: 1.625;
+
+/* Letter Spacing */
+--tracking-tight: -0.01em;
+--tracking-normal: 0;
+--tracking-wide: 0.025em;}
+
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
